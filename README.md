@@ -6,7 +6,7 @@ hushhh. is a free macOS menu bar app that keeps your active window clear and blu
 
 **[下载 macOS 版 · Download for macOS](https://github.com/asharpspoon/hushhh/releases)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
 
-macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
+v0.2.1　·　macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
 
 ## 开始使用 · Getting started
 
@@ -26,21 +26,21 @@ This build is ad hoc signed and has not been notarized by Apple. macOS may warn 
 
 | 想做的事 | 操作 |
 | --- | --- |
-| 临时看清后台窗口 | 将指针停在露出的窗口区域。默认临时预览无需录屏权限 |
+| 临时看清后台窗口 | 将指针停在露出的窗口区域。可在「设置」中开启或关闭悬停预览。新用户默认选择「置顶」，未授权录屏时使用「临时」（Beta） |
 | 对照两份文档 | 将清晰窗口数量设为 2，可为不同显示器分别配置 |
 | 让某个应用始终清晰 | 在「操作」中添加到白名单 |
 | 减少误点 | 将应用加入黑名单并开启限制。关闭模糊后限制仍可生效，需要操作该应用时先解除限制 |
 | 切换模糊或黑名单 | 默认快捷键分别为 ⌥⌘H 和 ⌥⌘B，可自定义 |
-| 手动更新 | 进入「关于 → 检查更新」打开发布页，退出旧版后用新版本替换 |
+| 更新应用 | 旧版用户请手动安装 v0.2.1。从 v0.2.1 起，点「关于 → 检查更新」自动下载并验证新版，再点「安装并重启」 |
 
 | Task | How to do it |
 | --- | --- |
-| Preview a background window | Hover over the visible part of the window. The default **In place** preview works without Screen Recording permission. |
+| Preview a background window | Hover over the visible part of the window. Toggle hover previews in Settings. New users start with **On top**. Without Screen Recording access, the app uses **In place** (Beta). |
 | Compare two documents | Set the number of clear windows to 2. You can choose a different count for each display. |
 | Keep an app clear | Add it to **Actions → Always clear**. |
 | Prevent accidental clicks | Add the app to **Actions → Blocklist** and enable the blocklist. Restrictions can stay active even when blur is off. Disable them before interacting with the app. |
 | Toggle blur or the blocklist | Press ⌥⌘H for blur or ⌥⌘B for the blocklist. You can customize both shortcuts. |
-| Update manually | Choose **About → Check for updates** to open the releases page. Download the new version, quit the app, and replace the old copy. |
+| Update the app | Install v0.2.1 manually if you have an older version. From v0.2.1 onward, choose **About → Check for updates** to download and verify an available update, then choose **Install & Restart**. |
 
 ## 权限与使用边界 · Permissions and limitations
 
@@ -48,9 +48,9 @@ This build is ad hoc signed and has not been notarized by Apple. macOS may warn 
 
 The **On top** preview needs Screen Recording permission to show the selected window. You can revoke access in System Settings. The blocklist helps prevent accidental clicks. Lock your screen to protect sensitive information, and check what’s visible before sharing your screen.
 
-反馈问题时，请注明应用构建号、macOS 版本、屏幕数量和复现步骤。Issues 公开可见，贴图前请遮住个人信息和业务内容。
+反馈问题时，请注明应用版本号、macOS 版本、屏幕数量和复现步骤。Issues 公开可见，贴图前请遮住个人信息和业务内容。
 
-When reporting a problem, include the app’s build number, your macOS version, the number of displays, and steps to reproduce the issue. GitHub Issues are public. Hide personal and work information in screenshots before posting.
+When reporting a problem, include the app version, your macOS version, the number of displays, and steps to reproduce the issue. GitHub Issues are public. Hide personal and work information in screenshots before posting.
 
 ## 发布说明 · Distribution
 
