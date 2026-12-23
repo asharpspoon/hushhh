@@ -8,15 +8,21 @@ hushhh. is a free macOS menu bar app that keeps your active window clear and blu
 
 macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
 
-## 开始使用
+## 开始使用 · Getting started
 
 1. 在 Releases 下载 DMG，打开后将应用拖入「应用程序」。
 2. 从「应用程序」启动 hushhh.，在「系统设置 → 隐私与安全性 → 辅助功能」中授权，以便识别和切换窗口。
 3. 单击菜单栏图标切换模糊，右键或按住 Control 点按打开菜单。需要自动启动时，在设置中打开「登录时启动」。
 
+1. Download the DMG from **Releases**, open it, and drag the app into **Applications**.
+2. Launch hushhh. from **Applications**. Grant access in **System Settings → Privacy & Security → Accessibility** so the app can identify and switch between windows.
+3. Click the menu bar icon to toggle blur. Right-click or Control-click to open the menu. To launch the app automatically, enable **Open at login** in **Settings**.
+
 本版使用本地临时签名，尚未通过 Apple 公证。macOS 可能提示无法验证开发者。请先核对下载来源和发布页列出的 SHA-256。系统报告文件损坏或检测到恶意软件时请停止安装并反馈。
 
-## 日常使用
+This build is ad hoc signed and has not been notarized by Apple. macOS may warn that it cannot verify the developer. Check the download source and compare the file’s SHA-256 checksum with the one on the release page. If macOS reports that the file is damaged or detects malware, stop the installation and report the issue.
+
+## 日常使用 · Everyday use
 
 | 想做的事 | 操作 |
 | --- | --- |
@@ -27,14 +33,29 @@ macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
 | 切换模糊或黑名单 | 默认快捷键分别为 ⌥⌘H 和 ⌥⌘B，可自定义 |
 | 手动更新 | 进入「关于 → 检查更新」打开发布页，退出旧版后用新版本替换 |
 
-## 权限与使用边界
+| Task | How to do it |
+| --- | --- |
+| Preview a background window | Hover over the visible part of the window. The default **In place** preview works without Screen Recording permission. |
+| Compare two documents | Set the number of clear windows to 2. You can choose a different count for each display. |
+| Keep an app clear | Add it to **Actions → Always clear**. |
+| Prevent accidental clicks | Add the app to **Actions → Blocklist** and enable the blocklist. Restrictions can stay active even when blur is off. Disable them before interacting with the app. |
+| Toggle blur or the blocklist | Press ⌥⌘H for blur or ⌥⌘B for the blocklist. You can customize both shortcuts. |
+| Update manually | Choose **About → Check for updates** to open the releases page. Download the new version, quit the app, and replace the old copy. |
+
+## 权限与使用边界 · Permissions and limitations
 
 置顶预览需要屏幕录制权限，用于显示目标窗口内容。授权可在系统设置中撤销。黑名单用于减少误触，不能代替锁屏或敏感信息保护。共享屏幕前请自行检查可见内容。
 
+The **On top** preview needs Screen Recording permission to show the selected window. You can revoke access in System Settings. The blocklist helps prevent accidental clicks. Lock your screen to protect sensitive information, and check what’s visible before sharing your screen.
+
 反馈问题时，请注明应用构建号、macOS 版本、屏幕数量和复现步骤。Issues 公开可见，贴图前请遮住个人信息和业务内容。
 
-## 发布说明
+When reporting a problem, include the app’s build number, your macOS version, the number of displays, and steps to reproduce the issue. GitHub Issues are public. Hide personal and work information in screenshots before posting.
+
+## 发布说明 · Distribution
 
 此仓库用于产品介绍、安装包发布和问题反馈。hushhh. 免费使用，源代码保持私有。
+
+This repository hosts the product guide, downloads, and issue tracker. The app is free to use. Its source code remains private.
 
 早餐酒 · breakfastwine
