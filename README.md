@@ -1,10 +1,12 @@
 # hushhh.
 
-让正在使用的窗口保持清晰，淡化桌面上其他窗口的内容。hushhh. 是一款免费的 macOS 菜单栏工具。
+hushhh. 是一款免费的 macOS 菜单栏工具。正在使用的窗口保持清晰，其他窗口自动模糊。想看一眼后台窗口时，把鼠标移过去就好。
 
-**[下载 macOS 版](https://github.com/asharpspoon/hushhh/releases)**　·　[反馈问题](https://github.com/asharpspoon/hushhh/issues)
+hushhh. is a free macOS menu bar app that keeps your active window clear and blurs the rest. Hover over a background window to take a quick look without switching apps.
 
-支持 macOS 14 及以上，提供 Apple Silicon 和 Intel 通用安装包。当前为公开测试版。
+**[下载 macOS 版 · Download for macOS](https://github.com/asharpspoon/hushhh/releases)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
+
+macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
 
 ## 开始使用
 
@@ -33,6 +35,6 @@
 
 ## 发布说明
 
-此仓库用于产品介绍、安装包发布和问题反馈。hushhh. 免费使用，源代码保持私有。感谢 FocusBlur 项目，相关 MIT 许可及版权声明随应用提供。
+此仓库用于产品介绍、安装包发布和问题反馈。hushhh. 免费使用，源代码保持私有。
 
 早餐酒 · breakfastwine
