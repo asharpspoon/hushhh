@@ -4,9 +4,13 @@ hushhh. 是一款免费的 macOS 菜单栏工具。正在使用的窗口保持�
 
 hushhh. is a free macOS menu bar app that keeps your active window clear and blurs the rest. Hover over a background window to take a quick look without switching apps.
 
-**[下载 macOS 版 · Download for macOS](https://github.com/asharpspoon/hushhh/releases)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
+**仅限手动安装。** 从旧版升级后，macOS 可能要求重新授予辅助功能和屏幕录制权限。希望保留现有授权的用户可以继续使用已安装版本。v0.2.5 已下架，无需降级。
 
-[v0.2.5](https://github.com/asharpspoon/hushhh/releases/tag/v0.2.5)　·　macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
+**Manual installation only.** macOS may ask you to grant Accessibility and Screen Recording access again after upgrading. If you prefer to keep your existing permissions, stay on your installed version. v0.2.5 has been withdrawn. No downgrade is needed.
+
+**[下载 v0.2.6 · Download for macOS](https://github.com/asharpspoon/hushhh/releases/tag/v0.2.6)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
+
+macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
 
 ## 开始使用 · Getting started
 
@@ -35,7 +39,7 @@ Settings, Actions and About each fit on one screen. Use the arrows to browse app
 | 让某个应用始终清晰 | 在「操作」中添加到白名单 |
 | 减少误点 | 将应用加入黑名单并开启限制。关闭模糊会立即暂停黑名单，重新开启模糊后沿用原设置 |
 | 切换模糊或黑名单 | 默认快捷键分别为 ⌥⌘H 和 ⌥⌘B，可自定义 |
-| 更新应用 | 低于 v0.2.1 的版本请手动安装最新 DMG。从 v0.2.1 起，点「关于 → 检查更新」自动下载并验证新版，再点「安装并重启」 |
+| 更新应用 | 手动安装 v0.2.6 后，启动或重新打开时自动检查新版，常驻运行时每天检查一次。收到提示后可选择下载或稍后处理。应用内安装前会核对签名身份 |
 
 | Task | How to do it |
 | --- | --- |
@@ -44,7 +48,7 @@ Settings, Actions and About each fit on one screen. Use the arrows to browse app
 | Keep an app clear | Add it to **Actions → Always clear**. |
 | Prevent accidental clicks | Add the app to **Actions → Blocklist** and enable the blocklist. Turning blur off pauses the blocklist immediately. Turning blur back on restores your previous preference. |
 | Toggle blur or the blocklist | Press ⌥⌘H for blur or ⌥⌘B for the blocklist. You can customize both shortcuts. |
-| Update the app | For versions older than v0.2.1, install the latest DMG manually. From v0.2.1 onward, choose **About → Check for updates** to download and verify an available update, then choose **Install & Restart**. |
+| Update the app | Install v0.2.6 manually. It checks for updates on launch, on reopen and daily while running. Download or defer when prompted. In-app installation checks signing identity before replacement. |
 
 ## 权限与使用边界 · Permissions and limitations
 
