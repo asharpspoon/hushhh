@@ -4,13 +4,13 @@ hushhh. 是一款免费的 macOS 菜单栏工具。正在使用的窗口保持�
 
 hushhh. is a free macOS menu bar app that keeps your active window clear and blurs the rest. Hover over a background window to take a quick look without switching apps.
 
-**[下载 macOS 版 · Download for macOS](https://github.com/asharpspoon/hushhh/releases)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
+**[下载 v0.2.5 · Download for macOS](https://github.com/asharpspoon/hushhh/releases/tag/v0.2.5)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
 
-v0.2.1　·　macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
+[v0.2.5](https://github.com/asharpspoon/hushhh/releases/tag/v0.2.5)　·　macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
 
-当前公开下载版本为 v0.2.1。已安装更高版本的用户可以继续使用，无需降级。更新后，macOS 可能要求你再次确认辅助功能和屏幕录制权限。
+已有 v0.2.1 至 v0.2.4 的用户可直接点「关于 → 检查更新」，下载完成后点「安装并重启」。macOS 可能要求重新授予辅助功能和屏幕录制权限。
 
-The current public download is v0.2.1. If you already have a newer version, keep it. No downgrade is needed. After an update, macOS may ask you to grant Accessibility and Screen Recording access again.
+On v0.2.1 through v0.2.4, choose **About → Check for Updates**, then **Install & Restart**. macOS may ask for Accessibility and Screen Recording access again.
 
 ## 开始使用 · Getting started
 
@@ -28,23 +28,27 @@ This build is ad hoc signed and has not been notarized by Apple. macOS may warn 
 
 ## 日常使用 · Everyday use
 
+设置、操作、关于三个页面均可单屏查看。黑白名单每页显示 4 个应用，可用左右箭头翻页。右键点击语言按钮可恢复跟随系统语言。
+
+Settings, Actions and About each fit on one screen. Use the arrows to browse app lists four at a time. Right-click the language button to follow the system language again.
+
 | 想做的事 | 操作 |
 | --- | --- |
 | 临时看清后台窗口 | 将指针停在露出的窗口区域。可在「设置」中开启或关闭悬停预览。新用户默认选择「置顶」，未授权录屏时使用「临时」（Beta） |
 | 对照两份文档 | 将清晰窗口数量设为 2，可为不同显示器分别配置 |
 | 让某个应用始终清晰 | 在「操作」中添加到白名单 |
-| 减少误点 | 将应用加入黑名单并开启限制。关闭模糊后限制仍可生效，需要操作该应用时先解除限制 |
+| 减少误点 | 将应用加入黑名单并开启限制。关闭模糊会立即暂停黑名单，重新开启模糊后沿用原设置 |
 | 切换模糊或黑名单 | 默认快捷键分别为 ⌥⌘H 和 ⌥⌘B，可自定义 |
-| 更新应用 | 旧版用户请手动安装 v0.2.1。从 v0.2.1 起，点「关于 → 检查更新」自动下载并验证新版，再点「安装并重启」 |
+| 更新应用 | 低于 v0.2.1 的版本请手动安装最新 DMG。从 v0.2.1 起，点「关于 → 检查更新」自动下载并验证新版，再点「安装并重启」 |
 
 | Task | How to do it |
 | --- | --- |
 | Preview a background window | Hover over the visible part of the window. Toggle hover previews in Settings. New users start with **On top**. Without Screen Recording access, the app uses **In place** (Beta). |
 | Compare two documents | Set the number of clear windows to 2. You can choose a different count for each display. |
 | Keep an app clear | Add it to **Actions → Always clear**. |
-| Prevent accidental clicks | Add the app to **Actions → Blocklist** and enable the blocklist. Restrictions can stay active even when blur is off. Disable them before interacting with the app. |
+| Prevent accidental clicks | Add the app to **Actions → Blocklist** and enable the blocklist. Turning blur off pauses the blocklist immediately. Turning blur back on restores your previous preference. |
 | Toggle blur or the blocklist | Press ⌥⌘H for blur or ⌥⌘B for the blocklist. You can customize both shortcuts. |
-| Update the app | Install v0.2.1 manually if you have an older version. From v0.2.1 onward, choose **About → Check for updates** to download and verify an available update, then choose **Install & Restart**. |
+| Update the app | For versions older than v0.2.1, install the latest DMG manually. From v0.2.1 onward, choose **About → Check for updates** to download and verify an available update, then choose **Install & Restart**. |
 
 ## 权限与使用边界 · Permissions and limitations
 
