@@ -4,22 +4,26 @@ hushhh. 是一款免费的 macOS 菜单栏工具。正在使用的窗口保持�
 
 hushhh. is a free macOS menu bar app that keeps your active window clear and blurs the rest. Hover over a background window to take a quick look without switching apps.
 
-**[下载 v0.2.5 · Download for macOS](https://github.com/asharpspoon/hushhh/releases/tag/v0.2.5)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
+**[下载 v0.3.0 · Download for macOS](https://github.com/asharpspoon/hushhh/releases/tag/v0.3.0)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
 
-[v0.2.5](https://github.com/asharpspoon/hushhh/releases/tag/v0.2.5)　·　macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
+[v0.3.0](https://github.com/asharpspoon/hushhh/releases/tag/v0.3.0)　·　macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
 
-已有 v0.2.1 至 v0.2.4 的用户可直接点「关于 → 检查更新」，下载完成后点「安装并重启」。macOS 可能要求重新授予辅助功能和屏幕录制权限。
+已有 v0.2.1 至 v0.2.5 的用户可直接点「关于 → 检查更新」，下载完成后点「安装并重启」。macOS 可能要求重新授予辅助功能和屏幕录制权限。
 
-On v0.2.1 through v0.2.4, choose **About → Check for Updates**, then **Install & Restart**. macOS may ask for Accessibility and Screen Recording access again.
+On v0.2.1 through v0.2.5, choose **About → Check for Updates**, then **Install & Restart**. macOS may ask for Accessibility and Screen Recording access again.
+
+v0.2.6 用户请手动安装一次。v0.3.0 起，应用会在启动时自动检查更新。
+
+If you have v0.2.6, install this DMG manually once. Starting with v0.3.0, hushhh. checks for updates at launch.
 
 ## 开始使用 · Getting started
 
 1. 在 Releases 下载 DMG，打开后将应用拖入「应用程序」。
-2. 从「应用程序」启动 hushhh.，在「系统设置 → 隐私与安全性 → 辅助功能」中授权，以便识别和切换窗口。
+2. 从「应用程序」启动 hushhh.，跟随引导授权辅助功能，以便识别和切换窗口。默认置顶预览还需屏幕录制权限，也可选择「改用临时预览」。
 3. 单击菜单栏图标切换模糊，右键或按住 Control 点按打开菜单。需要自动启动时，在设置中打开「登录时启动」。
 
 1. Download the DMG from **Releases**, open it, and drag the app into **Applications**.
-2. Launch hushhh. from **Applications**. Grant access in **System Settings → Privacy & Security → Accessibility** so the app can identify and switch between windows.
+2. Launch hushhh. from **Applications**. Follow the Accessibility guide so the app can identify and switch between windows. For floating previews, grant Screen Recording access or choose **Use In-Place Preview** to skip it.
 3. Click the menu bar icon to toggle blur. Right-click or Control-click to open the menu. To launch the app automatically, enable **Open at login** in **Settings**.
 
 本版使用本地临时签名，尚未通过 Apple 公证。macOS 可能提示无法验证开发者。请先核对下载来源和发布页列出的 SHA-256。系统报告文件损坏或检测到恶意软件时请停止安装并反馈。
@@ -39,7 +43,7 @@ Settings, Actions and About each fit on one screen. Use the arrows to browse app
 | 让某个应用始终清晰 | 在「操作」中添加到白名单 |
 | 减少误点 | 将应用加入黑名单并开启限制。关闭模糊会立即暂停黑名单，重新开启模糊后沿用原设置 |
 | 切换模糊或黑名单 | 默认快捷键分别为 ⌥⌘H 和 ⌥⌘B，可自定义 |
-| 更新应用 | 低于 v0.2.1 的版本请手动安装最新 DMG。从 v0.2.1 起，点「关于 → 检查更新」自动下载并验证新版，再点「安装并重启」 |
+| 更新应用 | v0.2.6 或早于 v0.2.1 的版本请手动安装最新 DMG。其他版本点「关于 → 检查更新」自动下载并验证新版，再点「安装并重启」 |
 
 | Task | How to do it |
 | --- | --- |
@@ -48,7 +52,7 @@ Settings, Actions and About each fit on one screen. Use the arrows to browse app
 | Keep an app clear | Add it to **Actions → Always clear**. |
 | Prevent accidental clicks | Add the app to **Actions → Blocklist** and enable the blocklist. Turning blur off pauses the blocklist immediately. Turning blur back on restores your previous preference. |
 | Toggle blur or the blocklist | Press ⌥⌘H for blur or ⌥⌘B for the blocklist. You can customize both shortcuts. |
-| Update the app | For versions older than v0.2.1, install the latest DMG manually. From v0.2.1 onward, choose **About → Check for updates** to download and verify an available update, then choose **Install & Restart**. |
+| Update the app | On v0.2.6 or versions older than v0.2.1, install the latest DMG manually. Otherwise, choose **About → Check for updates** to download and verify an available update, then choose **Install & Restart**. |
 
 ## 权限与使用边界 · Permissions and limitations
 
