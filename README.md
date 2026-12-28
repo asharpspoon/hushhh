@@ -1,20 +1,16 @@
 # hushhh.
 
-hushhh. 是一款免费的 macOS 菜单栏工具。正在使用的窗口保持清晰，其他窗口自动模糊。想看一眼后台窗口时，把鼠标移过去就好。
+## 让其他窗口，退到背景里。
 
-hushhh. is a free macOS menu bar app that keeps your active window clear and blurs the rest. Hover over a background window to take a quick look without switching apps.
+hushhh. 自动模糊后台窗口，让你专注眼前的工作。想看一眼参考图？鼠标移过去，停一下就能看。不用点击，移开就收起。
+
+Keep your work in focus and blur the windows behind it. Hover to peek at a reference, then move away to dismiss it. No clicks needed.
 
 **[下载 v0.3.0 · Download for macOS](https://github.com/asharpspoon/hushhh/releases/tag/v0.3.0)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
 
-[v0.3.0](https://github.com/asharpspoon/hushhh/releases/tag/v0.3.0)　·　macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
+免费使用 / Free　·　macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
 
-已有 v0.2.1 至 v0.2.5 的用户可直接点「关于 → 检查更新」，下载完成后点「安装并重启」。macOS 可能要求重新授予辅助功能和屏幕录制权限。
-
-On v0.2.1 through v0.2.5, choose **About → Check for Updates**, then **Install & Restart**. macOS may ask for Accessibility and Screen Recording access again.
-
-v0.2.6 用户请手动安装一次。v0.3.0 起，应用会在启动时自动检查更新。
-
-If you have v0.2.6, install this DMG manually once. Starting with v0.3.0, hushhh. checks for updates at launch.
+![排版时悬停查看银杏参考图，移开后继续设计封面。Hover to preview a reference without switching windows.](assets/hover.gif)
 
 ## 开始使用 · Getting started
 
@@ -29,6 +25,16 @@ If you have v0.2.6, install this DMG manually once. Starting with v0.3.0, hushhh
 本版使用本地临时签名，尚未通过 Apple 公证。macOS 可能提示无法验证开发者。请先核对下载来源和发布页列出的 SHA-256。系统报告文件损坏或检测到恶意软件时请停止安装并反馈。
 
 This build is ad hoc signed and has not been notarized by Apple. macOS may warn that it cannot verify the developer. Check the download source and compare the file’s SHA-256 checksum with the one on the release page. If macOS reports that the file is damaged or detects malware, stop the installation and report the issue.
+
+### 从旧版升级 · Upgrading from an earlier version
+
+已有 v0.2.1 至 v0.2.5 的用户可直接点「关于 → 检查更新」，下载完成后点「安装并重启」。macOS 可能要求重新授予辅助功能和屏幕录制权限。
+
+On v0.2.1 through v0.2.5, choose **About → Check for Updates**, then **Install & Restart**. macOS may ask for Accessibility and Screen Recording access again.
+
+v0.2.6 用户请手动安装一次。v0.3.0 起，应用会在启动时自动检查更新。
+
+If you have v0.2.6, install this DMG manually once. Starting with v0.3.0, hushhh. checks for updates at launch.
 
 ## 日常使用 · Everyday use
 
