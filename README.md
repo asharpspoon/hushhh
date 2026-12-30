@@ -6,7 +6,7 @@ hushhh. 自动模糊后台窗口，让你专注眼前的工作。想看一眼参
 
 Keep your work in focus and blur the windows behind it. Hover to peek at a reference, then move away to dismiss it. No clicks needed.
 
-**[下载 v0.3.0 · Download for macOS](https://github.com/asharpspoon/hushhh/releases/tag/v0.3.0)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
+**[下载 v0.3.1 · Download for macOS](https://github.com/asharpspoon/hushhh/releases/tag/v0.3.1)**　·　[反馈问题 · Report an issue](https://github.com/asharpspoon/hushhh/issues)
 
 免费使用 / Free　·　macOS 14+　·　Apple Silicon & Intel　·　公开测试版 / Public beta
 
@@ -38,7 +38,7 @@ If you have v0.2.6, install this DMG manually once. Starting with v0.3.0, hushhh
 
 ## 日常使用 · Everyday use
 
-设置、操作、关于三个页面均可单屏查看。黑白名单每页显示 4 个应用，可用左右箭头翻页。右键点击语言按钮可恢复跟随系统语言。
+设置、操作、关于三个页面均可单屏查看。应用名单每页显示 4 个应用，可用左右箭头翻页。右键点击语言按钮可恢复跟随系统语言。
 
 Settings, Actions and About each fit on one screen. Use the arrows to browse app lists four at a time. Right-click the language button to follow the system language again.
 
@@ -47,8 +47,8 @@ Settings, Actions and About each fit on one screen. Use the arrows to browse app
 | 临时看清后台窗口 | 将指针停在露出的窗口区域。可在「设置」中开启或关闭悬停预览。新用户默认选择「置顶」，未授权录屏时使用「临时」（Beta） |
 | 对照两份文档 | 将清晰窗口数量设为 2，可为不同显示器分别配置 |
 | 让某个应用始终清晰 | 在「操作」中添加到白名单 |
-| 减少误点 | 将应用加入黑名单并开启限制。关闭模糊会立即暂停黑名单，重新开启模糊后沿用原设置 |
-| 切换模糊或黑名单 | 默认快捷键分别为 ⌥⌘H 和 ⌥⌘B，可自定义 |
+| 减少误点 | 将应用加入「始终模糊」并开启限制。关闭模糊会立即暂停「始终模糊」，重新开启模糊后沿用原设置 |
+| 切换模糊或「始终模糊」 | 默认快捷键分别为 ⌥⌘H 和 ⌥⌘B，可自定义 |
 | 更新应用 | v0.2.6 或早于 v0.2.1 的版本请手动安装最新 DMG。其他版本点「关于 → 检查更新」自动下载并验证新版，再点「安装并重启」 |
 
 | Task | How to do it |
@@ -56,15 +56,15 @@ Settings, Actions and About each fit on one screen. Use the arrows to browse app
 | Preview a background window | Hover over the visible part of the window. Toggle hover previews in Settings. New users start with **On top**. Without Screen Recording access, the app uses **In place** (Beta). |
 | Compare two documents | Set the number of clear windows to 2. You can choose a different count for each display. |
 | Keep an app clear | Add it to **Actions → Always clear**. |
-| Prevent accidental clicks | Add the app to **Actions → Blocklist** and enable the blocklist. Turning blur off pauses the blocklist immediately. Turning blur back on restores your previous preference. |
-| Toggle blur or the blocklist | Press ⌥⌘H for blur or ⌥⌘B for the blocklist. You can customize both shortcuts. |
+| Prevent accidental clicks | Add the app to **Actions → Always Blur** and enable Always Blur. Turning blur off pauses Always Blur immediately. Turning blur back on restores your previous preference. |
+| Toggle blur or Always Blur | Press ⌥⌘H for blur or ⌥⌘B for Always Blur. You can customize both shortcuts. |
 | Update the app | On v0.2.6 or versions older than v0.2.1, install the latest DMG manually. Otherwise, choose **About → Check for updates** to download and verify an available update, then choose **Install & Restart**. |
 
 ## 权限与使用边界 · Permissions and limitations
 
-置顶预览需要屏幕录制权限，用于显示目标窗口内容。授权可在系统设置中撤销。黑名单用于减少误触，不能代替锁屏或敏感信息保护。共享屏幕前请自行检查可见内容。
+置顶预览需要屏幕录制权限，用于显示目标窗口内容。授权可在系统设置中撤销。「始终模糊」用于减少误触，不能代替锁屏或敏感信息保护。共享屏幕前请自行检查可见内容。
 
-The **On top** preview needs Screen Recording permission to show the selected window. You can revoke access in System Settings. The blocklist helps prevent accidental clicks. Lock your screen to protect sensitive information, and check what’s visible before sharing your screen.
+The **On top** preview needs Screen Recording permission to show the selected window. You can revoke access in System Settings. Always Blur helps prevent accidental clicks. Lock your screen to protect sensitive information, and check what’s visible before sharing your screen.
 
 反馈问题时，请注明应用版本号、macOS 版本、屏幕数量和复现步骤。Issues 公开可见，贴图前请遮住个人信息和业务内容。
 
